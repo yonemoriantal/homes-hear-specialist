@@ -1,391 +1,558 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>JYA Inc. — Engineering‑Grade Energy & Technical Support for Nebraska and Iowa</title>
-<meta name="description" content="Engineering‑grade energy and technical support for Nebraska and Iowa. HOMES, HEAR, NEAT modeling, energy analysis, drafting, BIM, estimating, and DOE‑aligned documentation." />
-<meta name="author" content="JYA Inc." />
-<style>
-/* ===========================
-JYA CANONICAL TEMPLATE — LOCKED
-EDIT TEXT ONLY
-=========================== */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --navy:#0b1a2e; --slate:#1e2d40; --steel:#3a4f66;
-  --accent:#4a90d9; --accent-dim:#3670b0;
-  --white:#ffffff; --divider:#2c3e55;
-  --text-main:#d0d8e2; --text-muted:#8a9bb0;
-  --font-sans:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;
-  --font-mono:'Cascadia Code','Consolas',monospace;
-  --max-width:1120px; --section-py:5rem;
-}
-html { scroll-behavior:smooth; font-size:16px; }
-body { font-family:var(--font-sans); background:var(--navy); color:var(--text-main); line-height:1.7; }
-a { color:var(--accent); text-decoration:none; }
-a:hover { color:var(--white); }
-.container { width:90%; max-width:var(--max-width); margin:0 auto; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-/* NAV */
-nav {
-  position:fixed; top:0; left:0; right:0; z-index:100;
-  background:rgba(11,26,46,.95);
-  border-bottom:1px solid var(--divider);
-}
-nav .container {
-  display:flex; align-items:center; justify-content:space-between;
-  padding:.85rem 0; gap:1rem; flex-wrap:wrap;
-}
-.brand { font-size:1.15rem; font-weight:700; color:#fff; letter-spacing:.04em; }
-.brand span { color:var(--accent); }
-nav ul { list-style:none; display:flex; gap:1.35rem; flex-wrap:wrap; }
-nav ul li a {
-  font-size:.82rem; font-weight:500; color:var(--text-muted);
-  text-transform:uppercase; letter-spacing:.08em;
-}
-nav ul li a:hover { color:#fff; }
+  <title>HOMES &amp; HEAR Rebates | NEAT Energy Modeling | Nebraska &amp; Iowa | JYA Inc.</title>
+  <meta name="description" content="JYA Inc. provides HOMES rebate and HEAR home electrification support, NEAT energy modeling, USDA REAP technical support, and whole-home energy analysis for homeowners, contractors, and agencies in Nebraska and Iowa." />
+  <meta name="author" content="JYA Inc." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://homes-hear-specialist.com/" />
 
-/* HERO */
-.hero {
-  min-height:100vh;
-  display:flex; align-items:center; justify-content:center;
-  text-align:center; padding:8rem 0 6rem;
-  background:
-    radial-gradient(ellipse at 30% 20%, rgba(74,144,217,.08), transparent 60%),
-    radial-gradient(ellipse at 70% 80%, rgba(74,144,217,.05), transparent 50%),
-    var(--navy);
-}
-.hero h1 {
-  font-size:clamp(2.2rem,5vw,3.6rem);
-  font-weight:700; color:#fff; line-height:1.15; margin-bottom:1rem;
-}
-.hero h1 span { color:var(--accent); }
-.hero .subtitle {
-  font-size:clamp(1rem,2vw,1.25rem);
-  color:var(--text-muted); max-width:760px; margin:0 auto 1.25rem;
-}
-.hero .credentials {
-  font-size:.8rem; color:var(--steel);
-  letter-spacing:.06em; text-transform:uppercase;
-  font-family:var(--font-mono); margin-bottom:1.5rem;
-}
-.cta-row { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem; }
-.btn {
-  display:inline-block; padding:.75rem 2rem; border-radius:4px;
-  font-size:.85rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
-  transition:all .2s;
-}
-.btn-primary { background:var(--accent); color:#fff; }
-.btn-primary:hover { background:var(--accent-dim); }
-.btn-outline { border:1px solid var(--steel); color:var(--text-main); background:transparent; }
-.btn-outline:hover { border-color:var(--accent); color:#fff; }
+  <meta property="og:title" content="HOMES &amp; HEAR Energy Support for Nebraska and Iowa | JYA Inc." />
+  <meta property="og:description" content="Home energy audit and modeling support, NEAT documentation, electrification readiness, and contractor rebate documentation from Plattsmouth, serving Omaha, Council Bluffs, Lincoln, and Des Moines." />
+  <meta property="og:url" content="https://homes-hear-specialist.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="JYA Inc. HOMES / HEAR Energy Support" />
 
-/* SECTIONS */
-section { padding:var(--section-py) 0; }
-section:nth-child(even) { background:var(--slate); }
-.section-label { font-size:.7rem; text-transform:uppercase; letter-spacing:.16em; color:var(--accent); margin-bottom:.5rem; }
-.section-title { font-size:clamp(1.5rem,3vw,2rem); font-weight:700; color:#fff; margin-bottom:1rem; }
-.section-intro { max-width:760px; color:var(--text-muted); margin-bottom:2.5rem; }
-.divider { width:48px; height:3px; background:var(--accent); margin-bottom:2rem; }
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="HOMES &amp; HEAR Energy Support | Nebraska &amp; Iowa | JYA Inc." />
+  <meta name="twitter:description" content="NEAT energy modeling, HOMES and HEAR rebate documentation, USDA REAP support, and electrification readiness for Nebraska and Iowa." />
 
-/* GRIDS */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
-.about-text p{margin-bottom:1rem;}
-.about-highlights{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
-.highlight-card{background:var(--navy);border:1px solid var(--divider);border-radius:6px;padding:1.4rem;}
-.highlight-card .number{font-size:1.8rem;font-weight:700;color:var(--accent);}
-.highlight-card .label{font-size:.78rem;color:var(--text-muted);text-transform:uppercase;}
-.highlight-card .desc{margin-top:.6rem;font-size:.85rem;color:var(--text-muted);line-height:1.5;}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;}
-.service-card{background:var(--navy);border:1px solid var(--divider);border-radius:6px;padding:2rem;}
-.service-card h3{color:#fff;margin-bottom:.6rem;}
-.service-card p{color:var(--text-muted);font-size:.9rem;}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
-.contact-info-item{display:flex;gap:.75rem;margin-bottom:1.3rem;}
-.contact-form input,.contact-form textarea{
-  width:100%; padding:.75rem 1rem; margin-bottom:1rem;
-  background:var(--navy); border:1px solid var(--divider);
-  border-radius:4px; color:var(--text-main);
-}
-footer{
-  border-top:1px solid var(--divider);
-  padding:2.5rem 0; text-align:center;
-  font-size:.78rem; color:var(--text-muted);
-}
-</style>
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JYA Inc. HOMES / HEAR Energy Support",
+    "legalName": "JYA, INC.",
+    "url": "https://homes-hear-specialist.com/",
+    "email": "jyainc@outlook.com",
+    "telephone": "+1-402-430-5418",
+    "description": "HOMES and HEAR rebate documentation, NEAT energy modeling, whole-home energy analysis, electrification readiness, USDA REAP technical support, 3D scanning, drafting, BIM, and cost estimating for Nebraska and Iowa.",
+    "foundingDate": "2017-02-24",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "302 Prairie Road",
+      "addressLocality": "Plattsmouth",
+      "addressRegion": "NE",
+      "postalCode": "68048",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Plattsmouth" },
+      { "@type": "City", "name": "Omaha" },
+      { "@type": "City", "name": "Council Bluffs" },
+      { "@type": "City", "name": "Lincoln" },
+      { "@type": "City", "name": "Des Moines" },
+      { "@type": "State", "name": "Nebraska" },
+      { "@type": "State", "name": "Iowa" }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "John Yonemori-Antal",
+      "jobTitle": "Owner",
+      "sameAs": "https://www.linkedin.com/in/jya402"
+    },
+    "identifier": [
+      { "@type": "PropertyValue", "name": "UEI", "value": "ZC7RMSNUJH81" },
+      { "@type": "PropertyValue", "name": "CAGE", "value": "1Z2V0" },
+      { "@type": "PropertyValue", "name": "Nebraska Contractor Registration", "value": "24979-26" }
+    ],
+    "naics": "541330",
+    "knowsAbout": [
+      "HOMES rebate Nebraska Iowa",
+      "HEAR home electrification rebates",
+      "NEAT energy modeling",
+      "DOE Weatherization Assistant",
+      "Home energy audit and modeling support",
+      "USDA REAP technical support",
+      "Contractor rebate documentation",
+      "Residential and small commercial energy analysis",
+      "Heat pump and panel upgrade readiness"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "HOMES / HEAR energy services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HOMES and HEAR readiness and contractor rebate documentation" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NEAT energy modeling and DOE Weatherization Assistant support" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Whole-home energy analysis and electrification readiness" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "USDA REAP technical support" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D scanning and as-built documentation" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drafting, BIM, and cost estimating" } }
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/jya402",
+      "https://jyainc.com",
+      "https://jya-rural-engineering.com"
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <!--
+    JYA Inc. HOMES / HEAR specialist site for https://homes-hear-specialist.com
+    Edit visible copy in this file. Styles live in styles.css.
+    Contact email: jyainc@outlook.com
+    Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+  -->
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAVIGATION (Updated with one clean link to JYA Inc.) -->
-<nav>
-  <div class="container">
-    <a href="#home" class="brand">JYA<span>.</span></a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <!-- Clean single link to main JYA site -->
-      <li><a href="https://jyainc.com">JYA Inc. (Mission-Critical)</a></li>
-    </ul>
-  </div>
-</nav>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">JYA</span>
+        <span class="brand-text">
+          <span class="brand-name">JYA<span>.</span> Inc.</span>
+          <span class="brand-tag">HOMES · HEAR · Energy Support</span>
+        </span>
+      </a>
 
-<section class="hero" id="home">
-  <div class="container">
-    <p class="credentials">HOMES · HEAR · NEAT · ENERGY ANALYSIS</p>
-    <h1>JYA Inc.<br><span>Engineering‑Grade Energy & Technical Support</span></h1>
-    <p class="subtitle">Engineering Grade Energy & Technical Support for Nebraska and Iowa</p>
-    <p class="subtitle">John Yonemori‑Antal, Principal</p>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
 
-    <div class="cta-row">
-      <a href="#services" class="btn btn-primary">Explore Services</a>
-      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="site-menu">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#region">Service Area</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-sister" href="https://jyainc.com">JYA Inc.</a></li>
+          <li><a class="nav-sister" href="https://jya-rural-engineering.com">Rural Engineering</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="about">
-  <div class="container">
-    <p class="section-label">Program Glossary</p>
-    <h2 class="section-title">Energy Programs & Tools</h2>
-    <div class="divider"></div>
-
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          Federal programs and tools administered or supported by the U.S. Department of Energy (DOE) and USDA
-          that define incentives, modeling requirements, and documentation standards.
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="hero-kicker">Plattsmouth, Nebraska · Omaha / Council Bluffs · Iowa</p>
+        <h1>HOMES and HEAR energy support for <span>Nebraska and Iowa</span></h1>
+        <p class="hero-lead">
+          JYA Inc. helps homeowners, contractors, small businesses, and agencies prepare
+          whole-home energy analysis, NEAT energy modeling, electrification readiness,
+          and rebate documentation. Work also includes 3D scanning, drafting and BIM,
+          and cost estimating for residential and small commercial projects.
         </p>
-
-        <p><strong>🌱 Iowa’s New IRA Energy Rebates (2026)</strong><br>
-          Helping homeowners cut energy costs with performance‑based upgrades and electrification incentives
-        </p>
-
-        <p>
-          Iowa is rolling out two major Inflation Reduction Act (IRA) rebate programs in 2026, administered by the Iowa Economic Development Authority (IEDA).
-          JYA Inc. helps homeowners and agencies navigate these programs from assessment through installation.
-        </p>
-
-        <p><strong>🏠 HOMES Program — Rebates for Measured Energy Savings</strong><br>
-          For all income levels. Rewards whole home efficiency improvements that achieve 20%+ energy savings.
-          Rebates up to $4,000, or up to $8,000 for LMI households.
-          Applies to insulation, air sealing, duct sealing, and high efficiency HVAC upgrades.
-          Requires energy modeling or utility bill based savings verification.
-        </p>
-
-        <p><strong>⚡ HEEHR Program — Instant Rebates for Electrification</strong><br>
-          For Low to Moderate Income (LMI) households. Point of sale discounts for heat pumps, heat pump water heaters,
-          electric stoves, panel upgrades, wiring, and insulation. Up to $14,000 per household.
-          Income based coverage: &lt;80% AMI up to 100% of equipment cost; 80–150% AMI up to 50% of cost.
-        </p>
-
-        <p><strong>Key Rules for 2026</strong><br>
-          No double dipping: HOMES and HEEHR cannot be used on the same measure.
-          State certified contractors required.
-          Can be combined with the 25C Federal Tax Credit (30% up to $2,000 for heat pumps).
-        </p>
-
-        <p>
-          JYA Inc. provides NEAT modeling preparation, contractor coordination, and rebate ready documentation
-          for Iowa homeowners and agencies.
-        </p>
-      </div>
-
-      <div class="about-highlights">
-        <div class="highlight-card">
-          <div class="number">HOMES</div>
-          <div class="label">Whole‑Home Savings</div>
-          <div class="desc">
-            Home Owner Managing Energy Savings (HOMES) — A U.S. DOE rebate program providing incentives for whole home energy upgrades
-            based on measured or modeled energy savings.
-          </div>
-        </div>
-
-        <div class="highlight-card">
-          <div class="number">HEAR</div>
-          <div class="label">Assessment Rebates</div>
-          <div class="desc">
-            Home Energy Assessment Rebate (HEAR) — A DOE program offering rebates for home energy assessments and targeted efficiency improvements,
-            including electrification and weatherization.
-          </div>
-        </div>
-
-        <div class="highlight-card">
-          <div class="number">NEAT</div>
-          <div class="label">DOE Modeling</div>
-          <div class="desc">
-            National Energy Audit Tool (NEAT) — DOE modeling software used to calculate baseline energy use, evaluate retrofit options,
-            and determine cost effective measures. Weatherization Assistant includes NEAT and supports state ready documentation.
-          </div>
-        </div>
-
-        <div class="highlight-card">
-          <div class="number">REAP</div>
-          <div class="label">Rural Funding</div>
-          <div class="desc">
-            USDA Rural Energy for America Program (REAP) — Federal grant and loan program supporting energy efficiency upgrades and renewable energy projects
-            for rural small businesses and agricultural producers.
-          </div>
+        <ul class="credential-row" aria-label="Principal credentials">
+          <li>PMP</li>
+          <li>CPE</li>
+          <li>CCP</li>
+          <li>CCM</li>
+          <li>LEED AP BD+C</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#contact">Contact JYA Inc.</a>
+          <a class="btn btn-outline" href="#programs">HOMES vs. HEAR</a>
         </div>
       </div>
-    </div>
+    </section>
 
-  </div>
-</section>
-
-<section id="services">
-  <div class="container">
-    <p class="section-label">Services</p>
-    <h2 class="section-title">Core Technical Services</h2>
-    <div class="divider"></div>
-
-    <p class="section-intro">
-      Engineering Grade Energy & Technical Support for Nebraska and Iowa.
-      JYA Inc. provides rural focused technical support for contractors, property owners, and small businesses across Nebraska and Iowa.
-    </p>
-
-    <p class="section-intro">
-      Our work includes: 3D scanning; Drafting & BIM; As built documentation; Estimating; Whole home energy analysis; Electrification readiness;
-      NEAT modeling and DOE aligned documentation.
-    </p>
-
-    <p class="section-intro">
-      We help clients prepare for DOE HOMES and HEAR programs — even before the states officially launch their portals.
-    </p>
-
-    <p class="section-intro">
-      <strong>Why These Programs Matter</strong><br>
-      Long Term Financial Benefits include lower monthly utility costs through high efficiency heat pumps, insulation, and electrification; reduced exposure to propane and fuel price volatility;
-      increased property value through modernized mechanical and electrical systems; lower maintenance costs from right sized, high efficiency equipment; and the ability to combine DOE rebates,
-      USDA REAP grants, and utility incentives to reduce upfront costs by 25–50%.
-    </p>
-
-    <p class="section-intro">
-      Long Term Performance & Resilience includes more stable indoor comfort during extreme heat and cold; improved indoor air quality and reduced carbon footprint;
-      electrical systems ready for EV charging and battery storage; and better alignment with state and federal energy resilience goals.
-    </p>
-
-    <div class="services-grid">
-      <div class="service-card">
-        <h3>HOMES & HEAR Readiness</h3>
-        <p>NEAT setup and modeling; auditor workflows; baseline and post retrofit modeling; documentation packages for state submission.</p>
-      </div>
-
-      <div class="service-card">
-        <h3>3D Scanning & As Built Documentation</h3>
-        <p>Accurate, field verified documentation for homes and small buildings.</p>
-      </div>
-
-      <div class="service-card">
-        <h3>Drafting & BIM</h3>
-        <p>Clean CAD and BIM deliverables for renovations, coordination, and contractor use.</p>
-      </div>
-
-      <div class="service-card">
-        <h3>Third Party Estimating</h3>
-        <p>Takeoffs, scope checks, proposal review, and change order validation.</p>
-      </div>
-
-      <div class="service-card">
-        <h3>Energy Analysis & USDA REAP</h3>
-        <p>Heat pump sizing, energy savings analysis, and USDA ready documentation for rural businesses and agricultural facilities.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="container">
-    <p class="section-label">Experience</p>
-    <h2 class="section-title">Federal Experience Applied Locally</h2>
-    <div class="divider"></div>
-
-    <p class="section-intro">
-      JYA Inc. brings more than 20 years of federal project experience across DHS, DoD, FBI, NAVFAC, USACE, VA, AFCEC, aviation, renewables, utilities,
-      and mission critical infrastructure — applied directly to residential and small business energy projects in Nebraska and Iowa.
-    </p>
-
-    <p class="section-intro">
-      <strong>Pre Launch Evaluations and Documentation</strong><br>
-      Nebraska and Iowa have not yet released official start dates for HOMES and HEAR.
-      JYA Inc. ensures contractors and property owners are fully prepared on Day One.
-    </p>
-
-    <p class="section-intro">
-      We perform all required evaluations before the programs go live: NEAT modeling for whole home energy savings; baseline and post retrofit modeling;
-      electrification readiness assessments; heat pump sizing and load calculations; contractor ready scopes of work; state ready HOMES and HEAR documentation;
-      federal ready USDA REAP documentation; and pre design mechanical and electrical evaluations for rural facilities, farms, and community buildings.
-    </p>
-
-    <p class="section-intro">
-      This early preparation reduces delays, improves rebate eligibility, and ensures compliance with DOE requirements.
-    </p>
-
-    <p class="section-intro">
-      <strong>Who We Support</strong><br>
-      Property Owners: homeowners; rural properties and farms; small businesses; community facilities (schools, clinics, churches, tribal facilities).<br>
-      Contractors: HVAC contractors needing NEAT modeling and HOMES/HEAR documentation; electricians preparing for panel upgrades and heat pump installations;
-      solar installers requiring integrated energy savings documentation; general contractors needing DOE aligned scopes and estimating support.<br>
-      State and Federal Agencies: Nebraska Department of Environment & Energy; Iowa energy offices; USDA Rural Development; local and tribal governments; community action agencies.
-    </p>
-
-    <p class="section-intro">
-      <strong>About JYA Inc.</strong><br>
-      John Yonemori Antal, Principal.
-      JYA Inc. delivers mechanical and electrical engineering services grounded in professional engineering expertise,
-      with PE stamped deliverables available through licensed teaming partners as project scope requires.
-      We are a rural focused technical consulting and energy engineering firm serving contractors, property owners, small businesses, and agencies across Nebraska and Iowa.
-      With more than 20 years of federal project experience, we bring federal grade precision to residential and small business energy projects.
-      Our work supports DOE HOMES, HEAR, and NEAT programs, helping contractors and property owners prepare before state portals launch through energy modeling,
-      documentation, and technical evaluations that meet federal and state requirements.
-    </p>
-
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container">
-    <p class="section-label">Contact</p>
-    <h2 class="section-title">Start a Conversation</h2>
-    <div class="divider"></div>
-
-    <div class="contact-grid">
-      <div>
+    <section class="section" id="programs">
+      <div class="container">
+        <p class="section-label">Program glossary</p>
+        <h2 class="section-title">HOMES, HEAR, NEAT, and USDA REAP</h2>
+        <div class="rule"></div>
         <p class="section-intro">
-          Serving contractors, property owners, and agencies across Nebraska and Iowa.
+          Federal energy programs and modeling tools set the documentation standard for
+          many Nebraska and Iowa upgrades. Program rules, rebate amounts, and availability
+          follow the administering state agencies, including the Iowa Economic Development
+          Authority (IEDA) in Iowa. Confirm current requirements before you commit to a scope.
         </p>
 
-        <div class="contact-info-item">
-          <div>Email</div>
-          <div><a href="mailto:john@jyainc.com">john@jyainc.com</a></div>
+        <div class="compare-grid">
+          <article class="compare-card homes">
+            <p class="kicker">Whole-home savings</p>
+            <h3>HOMES — Home Owner Managing Energy Savings</h3>
+            <p>
+              HOMES is the DOE whole-home efficiency rebate path. It rewards measured or
+              modeled energy savings from a package of upgrades.
+            </p>
+            <ul>
+              <li>Aimed at households across income levels, with higher support commonly available for low- and moderate-income homes.</li>
+              <li>Typical measures include insulation, air sealing, duct sealing, and high-efficiency HVAC.</li>
+              <li>Savings are verified by energy modeling or a utility-bill method, depending on the state program.</li>
+              <li>Published federal framework figures already used on this site: projects targeting 20% or greater savings, with rebates up to $4,000, or up to $8,000 for LMI households. State agencies set the live amounts.</li>
+            </ul>
+          </article>
+
+          <article class="compare-card hear">
+            <p class="kicker">Electrification and appliances</p>
+            <h3>HEAR / HEEHR — Home Electrification and Appliance Rebates</h3>
+            <p>
+              HEAR, also called HEEHR, is the DOE electrification and appliance rebate path.
+              It supports specified equipment and related electrical work through a
+              point-of-sale style incentive.
+            </p>
+            <ul>
+              <li>Focused on low- to moderate-income households.</li>
+              <li>Common measures include heat pumps, heat pump water heaters, electric cooking equipment, panel upgrades, wiring, and insulation tied to electrification.</li>
+              <li>Published federal framework figures already used on this site: up to $14,000 per household; below 80% AMI, coverage up to 100% of equipment cost; 80–150% AMI, up to 50%. State agencies set the live amounts.</li>
+            </ul>
+          </article>
         </div>
 
-        <div class="contact-info-item">
-          <div>Phone</div>
-          <div><a href="tel:+14024305418">(402) 430‑5418</a></div>
+        <p class="note-callout">
+          HOMES and HEAR generally cannot be used on the same measure. Contractor participation,
+          income documentation, and stacking with other incentives follow the administering agency.
+          The federal 25C tax credit has been described as 30% up to $2,000 for qualifying heat pumps;
+          tax rules change, so confirm current IRS guidance separately from rebate paperwork.
+        </p>
+
+        <div class="program-grid program-grid-follow">
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">NEAT</div>
+            <h3>NEAT energy modeling</h3>
+            <p>
+              The National Energy Audit Tool (NEAT) is DOE modeling software used to estimate
+              baseline energy use, test retrofit packages, and identify cost-effective measures.
+              It is part of DOE Weatherization Assistant and supports home energy audit and
+              modeling documentation for contractors and agencies.
+            </p>
+          </article>
+          <article class="program-card">
+            <div class="program-icon" aria-hidden="true">REAP</div>
+            <h3>USDA REAP technical support</h3>
+            <p>
+              The USDA Rural Energy for America Program supports energy-efficiency and
+              renewable-energy projects for rural small businesses and agricultural producers.
+              JYA Inc. prepares energy-savings analysis and USDA-ready technical documentation
+              for rural Nebraska and Iowa facilities.
+            </p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="contact-form">
-        <input type="text" placeholder="Your Name" />
-        <input type="email" placeholder="Your Email" />
-        <textarea placeholder="How can we help?"></textarea>
-        <button class="btn btn-primary">Send Message</button>
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">Energy analysis, documentation, and estimating</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Residential and small commercial energy analysis for Nebraska and Iowa clients who
+          need a clear baseline, a practical upgrade path, and paperwork that a contractor
+          or agency can actually use.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <h3>HOMES and HEAR readiness</h3>
+            <p>
+              Contractor rebate documentation, auditor workflows, baseline and post-retrofit
+              modeling, and submission packets aligned with Nebraska and Iowa HOMES and HEAR
+              requirements.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <h3>NEAT modeling support</h3>
+            <p>
+              NEAT setup, DOE Weatherization Assistant workflows, measure screening, and
+              modeled savings summaries for whole-home packages.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <h3>Electrification readiness</h3>
+            <p>
+              Heat pump and panel upgrade readiness, load and equipment notes, and
+              electrical-capacity checks so HVAC and electrical scopes stay coordinated.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">04</div>
+            <h3>USDA REAP support</h3>
+            <p>
+              Energy analysis and technical documentation for rural businesses, farms,
+              and agricultural facilities pursuing USDA REAP efficiency or renewable projects.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">05</div>
+            <h3>3D scanning and as-builts</h3>
+            <p>
+              Field-verified existing-conditions documentation for homes and small buildings,
+              supporting energy scopes, renovations, and contractor coordination.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">06</div>
+            <h3>Drafting, BIM, and estimating</h3>
+            <p>
+              CAD and BIM deliverables, quantity support, takeoffs, scope checks, and
+              third-party estimating for residential and small commercial energy work.
+            </p>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <section class="section" id="region">
+      <div class="container">
+        <p class="section-label">Service area</p>
+        <h2 class="section-title">Nebraska and Iowa, from the Omaha metro outward</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          JYA Inc. is based in Plattsmouth and supports clients across the Omaha and
+          Council Bluffs area, Lincoln, Des Moines, and rural Nebraska and Iowa.
+          An Omaha / Iowa energy consultant engagement can be on site, remote, or hybrid.
+        </p>
+        <ul class="region-list" aria-label="Primary service locations">
+          <li>Plattsmouth</li>
+          <li>Omaha</li>
+          <li>Council Bluffs</li>
+          <li>Lincoln</li>
+          <li>Des Moines</li>
+          <li>Rural Nebraska</li>
+          <li>Rural Iowa</li>
+        </ul>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <p class="kicker">Homeowners and property owners</p>
+            <h3>Homes, farms, and small buildings</h3>
+            <p>
+              Whole-home energy analysis, upgrade sequencing, and documentation for
+              owners who want lower operating cost and a clearer path through state rebate programs.
+            </p>
+          </article>
+          <article class="audience-card">
+            <p class="kicker">Contractors</p>
+            <h3>HVAC, electrical, solar, and general contractors</h3>
+            <p>
+              NEAT modeling, HOMES and HEAR documentation, heat-pump and panel-upgrade
+              readiness, and estimating support that keeps field scopes and rebate files aligned.
+            </p>
+          </article>
+          <article class="audience-card">
+            <p class="kicker">Small businesses</p>
+            <h3>Rural commercial and agricultural facilities</h3>
+            <p>
+              Energy-savings analysis and USDA REAP technical support for shops, farms,
+              and rural businesses planning efficiency or renewable upgrades.
+            </p>
+          </article>
+          <article class="audience-card">
+            <p class="kicker">Agencies</p>
+            <h3>State, local, tribal, and community partners</h3>
+            <p>
+              Technical support for agencies and community action partners working with
+              Nebraska and Iowa energy offices, USDA Rural Development, and local programs.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <p class="section-label">About</p>
+        <h2 class="section-title">JYA Inc. and the principal</h2>
+        <div class="rule"></div>
+        <div class="about-grid">
+          <div class="prose">
+            <p>
+              <strong>JYA Inc.</strong> is a one-person small business based in Plattsmouth, Nebraska,
+              led by John Yonemori-Antal, Owner. The firm is registered in SAM.gov as a small business.
+              The office is at 302 Prairie Road, Plattsmouth, NE 68048.
+            </p>
+            <p>
+              This practice applies more than 20 years of federal estimating, project-controls,
+              and field documentation experience to residential and small-business energy work.
+              The principal performs the work directly. Credentials include PMP, CPE, CCP, CCM,
+              and LEED AP BD+C.
+            </p>
+            <p>
+              Federal cost engineering and project controls are presented on
+              <a href="https://jyainc.com">jyainc.com</a>. Rural infrastructure support is on
+              <a href="https://jya-rural-engineering.com">jya-rural-engineering.com</a>.
+            </p>
+            <p class="note-callout">
+              Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+            </p>
+          </div>
+          <div class="stat-grid" aria-label="Company highlights">
+            <div class="stat-card"><div class="value">2017</div><div class="label">Established</div></div>
+            <div class="stat-card"><div class="value">NE / IA</div><div class="label">Service area</div></div>
+            <div class="stat-card"><div class="value">541330</div><div class="label">Primary NAICS</div></div>
+            <div class="stat-card"><div class="value">Small</div><div class="label">Business size</div></div>
+          </div>
+        </div>
+
+        <div class="diff-grid diff-grid-follow">
+          <article class="diff-card">
+            <h3>Principal performs the work</h3>
+            <p>Energy modeling, documentation, scanning, drafting, and estimating stay with the same practitioner from intake through delivery.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Federal discipline, local projects</h3>
+            <p>Estimating, quantity, and documentation habits from federal programs are applied to homes, contractors, and rural facilities.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Nebraska and Iowa coverage</h3>
+            <p>Based in Plattsmouth, with availability in Omaha, Council Bluffs, Lincoln, Des Moines, and rural communities in both states.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Licensed teaming when stamps are required</h3>
+            <p>Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sister">
+      <div class="container">
+        <p class="section-label">JYA Inc. family</p>
+        <h2 class="section-title">Related practices</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          HOMES and HEAR support is one of three JYA Inc. sites. Use the sister practices
+          when the assignment is federal cost engineering or rural infrastructure.
+        </p>
+        <div class="sister-grid">
+          <article class="sister-card">
+            <h3>Federal Cost Engineering &amp; Project Controls</h3>
+            <p>
+              Pre-construction estimating, DD Form 1391 programming support, project controls,
+              and BIM quantity support for federal, defense, and selected commercial work.
+            </p>
+            <a href="https://jyainc.com">Visit jyainc.com</a>
+          </article>
+          <article class="sister-card">
+            <h3>Rural Engineering &amp; Infrastructure Support</h3>
+            <p>
+              Practical engineering support for rural counties, municipalities, farms,
+              co-ops, and private rural building owners.
+            </p>
+            <a href="https://jya-rural-engineering.com">Visit jya-rural-engineering.com</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Direct contact and registration facts</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Reach John Yonemori-Antal, Owner, for HOMES and HEAR documentation, NEAT modeling,
+          USDA REAP support, scanning, drafting, or estimating.
+        </p>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-actions">
+              <a class="action-card" href="mailto:jyainc@outlook.com">
+                <span class="label">Email</span>
+                <span class="value">jyainc@outlook.com</span>
+              </a>
+              <a class="action-card" href="tel:+14024305418">
+                <span class="label">Call</span>
+                <span class="value">(402) 430-5418</span>
+              </a>
+              <a class="action-card" href="https://www.linkedin.com/in/jya402">
+                <span class="label">LinkedIn</span>
+                <span class="value">linkedin.com/in/jya402</span>
+              </a>
+            </div>
+            <p class="office-line">
+              Office: 302 Prairie Road, Plattsmouth, NE 68048<br />
+              John Yonemori-Antal, Owner, JYA Inc.
+            </p>
+          </div>
+
+          <aside class="facts-card" aria-labelledby="facts-heading">
+            <h3 id="facts-heading">JYA Inc. Registration &amp; Credentials</h3>
+            <p class="facts-lead">Use these identifiers for agency, contractor, and teaming packages.</p>
+            <dl class="facts-list">
+              <div>
+                <dt>Owner</dt>
+                <dd>John Yonemori-Antal</dd>
+              </div>
+              <div>
+                <dt>Credentials</dt>
+                <dd>PMP, CPE, CCP, CCM, LEED AP BD+C</dd>
+              </div>
+              <div>
+                <dt>UEI</dt>
+                <dd>ZC7RMSNUJH81</dd>
+              </div>
+              <div>
+                <dt>CAGE</dt>
+                <dd>1Z2V0</dd>
+              </div>
+              <div>
+                <dt>Registrations</dt>
+                <dd>SAM.gov Registered Small Business · Nebraska Contractor Reg. #24979-26</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>JYA Inc.</h2>
+          <p>HOMES, HEAR, NEAT modeling, and energy documentation for Nebraska and Iowa, from Plattsmouth.</p>
+        </div>
+        <div>
+          <h2>On this site</h2>
+          <ul class="footer-links">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#region">Service Area</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sister practices</h2>
+          <ul class="footer-sister">
+            <li><a href="https://jyainc.com">Federal Cost Engineering &amp; Project Controls</a></li>
+            <li><a href="https://jya-rural-engineering.com">Rural Engineering &amp; Infrastructure Support</a></li>
+            <li><a href="https://www.linkedin.com/in/jya402">LinkedIn</a></li>
+            <li><a href="mailto:jyainc@outlook.com">jyainc@outlook.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-meta">© 2026 JYA Inc. All rights reserved. UEI ZC7RMSNUJH81 · CAGE 1Z2V0</p>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- FOOTER (Updated with link to JYA Inc.) -->
-<footer>
-  © 2026 JYA Inc. — Engineering‑Grade Energy & Technical Support<br>
-  <a href="https://jyainc.com" style="margin-top: 0.75rem; display: inline-block;">
-    JYA Inc. — Mission-Critical Project Controls →
-  </a>
-</footer>
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const menu = document.querySelector(".nav-menu");
 
+    toggle.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (!target) return;
+        event.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+        menu.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
 </body>
 </html>
